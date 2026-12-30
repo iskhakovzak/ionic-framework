@@ -1,0 +1,8 @@
+{
+  "name": "ion-datetime-fractional-seconds",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "@ionic/core": "9.1.2" },
+  "devDependencies": { "vite": "8.4.6" }
+}

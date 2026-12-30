@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ion-datetime and fractional seconds</title>
+  </head>
+  <body>
+    <ion-app>
+      <ion-content class="ion-padding">
+        <p>3 fractional digits: 23 March 2023 is selected</p>
+        <ion-datetime id="three" value="2023-03-23T20:19:33.517"></ion-datetime>
+        <p>6 fractional digits: the value is ignored, see the console</p>
+        <ion-datetime id="six" value="2023-03-23T20:19:33.517384"></ion-datetime>
+      </ion-content>
+    </ion-app>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
